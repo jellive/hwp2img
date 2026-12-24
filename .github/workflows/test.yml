@@ -26,11 +26,11 @@ jobs:
       matrix:
         os: [windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # 3.11 고정 — 실제로 검증된 유일한 조합이다(.python-version).
       # pyproject 의 requires-python 은 하한선만 걸어 둬서 그냥 두면 더 넓은 버전을 쓴다.
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip

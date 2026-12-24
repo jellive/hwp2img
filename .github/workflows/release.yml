@@ -20,9 +20,9 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip
@@ -163,7 +163,7 @@ jobs:
 
       # 릴리즈 생성은 **맨 마지막 한 스텝**이다. 앞이 하나라도 깨지면 릴리즈가 안 생긴다.
       # fail_on_unmatched_files 로 exe 가 없는데 릴리즈만 만들어지는 것을 막는다.
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           body_path: RELEASE_NOTES.md
           fail_on_unmatched_files: true
