@@ -1,6 +1,7 @@
-PyMuPDF>=1.28.2
-Pillow>=12.3.0
-pytest>=9.1.1
+# 2.x 는 onnxruntime 등이 딸려 와 onefile 크기가 두 배를 넘는다(2026-12-25 mac PyInstaller 실측 36MB→83MB). 올리려면 Windows exe 를 확인하고.
+PyMuPDF>=1.28.2,<2
+Pillow>=13.0.0
+pytest>=9.2.0
 
 pyhwpx>=1.7.2; sys_platform == "win32"
 pywin32>=309; sys_platform == "win32"
