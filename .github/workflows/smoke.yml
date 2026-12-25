@@ -17,8 +17,8 @@ jobs:
   launch:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: pip
@@ -123,7 +123,7 @@ jobs:
       # 릴리즈를 내지 않고 exe 를 받아 볼 수 있게 한다 — 실기기 확인용.
       - name: exe 를 아티팩트로 올린다
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: hwp2img-exe
           path: dist/hwp2img.exe
