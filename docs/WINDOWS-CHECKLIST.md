@@ -48,7 +48,7 @@ gh run download 35425233062 -n hwp2img-exe -D .
 ```powershell
 git clone https://github.com/jellive/hwp2img.git
 cd hwp2img
-python -m venv .venv          # ★Python 3.11.x — 0-4 를 먼저 읽을 것
+python -m venv .venv          # ★Python 3.14.x — 0-4 를 먼저 읽을 것
 .venv\Scripts\activate
 pip install -r requirements.txt pyinstaller
 pytest                        # → 154 passed. 안 나오면 여기서 멈춘다
@@ -73,11 +73,11 @@ hiddenimports 수집이 실패한다(경고만 나고 빌드는 된다). 어머�
 **Windows 에서 154 가 안 나오면 그 자리에서 멈춰라.** 그 밑은 전부 못 믿는다.
 (커버리지 92% 는 2026-08 수치고 그 뒤로 다시 안 쟀다 — 근거로 쓰지 마라.)
 
-### 0-4. Python 은 3.11.x
+### 0-4. Python 은 3.14.x
 
-검증된 조합은 **Windows 11 Pro + 한컴오피스 한글 9.0.0.562 + Python 3.11** 뿐이다(2026-08-09 실측).
-`pyproject.toml` 은 하한선(`>=3.11`)만 걸어 놔서 최신 파이썬을 그냥 깔면 조용히 넘어간다.
-(Mac `.venv` 는 3.14 로 드리프트해 있는데 그건 개발 편의 환경이라 일부러 안 고쳤다.)
+`.python-version`·CI·릴리즈 빌드가 3.14 다. **실기기 변환은 3.14 로 아직 확인하지 않았다** —
+실기기에서 검증된 조합은 Windows 11 Pro + 한컴오피스 한글 9.0.0.562 + Python 3.11 이었다(2026-08-09 실측).
+`pyproject.toml` 은 하한선(`>=3.14`)만 걸어 놔서 더 새 파이썬을 그냥 깔면 조용히 넘어간다.
 
 ---
 
